@@ -1,0 +1,13 @@
+# Render.com blueprint — deploys MediBook as a single free web service.
+# In the Render dashboard: New + -> Blueprint -> select this repository.
+services:
+  - type: web
+    name: medibook
+    runtime: node
+    plan: free
+    buildCommand: npm run setup && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true

@@ -1,0 +1,16 @@
+{
+  "name": "medibook",
+  "version": "3.0.0",
+  "description": "MediBook - Clinic Appointment & Patient Record Management System (run scripts)",
+  "private": true,
+  "engines": {
+    "node": ">=18 <=22"
+  },
+  "scripts": {
+    "setup": "npm --prefix server install --no-audit --no-fund && npm --prefix client install --no-audit --no-fund",
+    "build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "start": "npm --prefix server start",
+    "dev": "npm --prefix client run dev"
+  }
+}
